@@ -1,0 +1,20 @@
+[2026-04-26 01:13:08] INFO : System started
+[2026-04-26 01:13:08] INFO : Emergency request received
+[2026-04-26 01:13:08] WARN : High traffic in rescue route
+[2026-04-26 01:13:08] ERROR : Ambulance delay detected
+[2026-04-26 01:24:00] INFO : System started
+[2026-04-26 01:24:00] INFO : Emergency request received
+[2026-04-26 01:24:00] WARN : High traffic in rescue route
+[2026-04-26 01:24:00] ERROR : Ambulance delay detected
+[2026-04-26 01:24:36] INFO : System started
+[2026-04-26 01:24:36] INFO : Emergency request received
+[2026-04-26 01:24:36] WARN : High traffic in rescue route
+[2026-04-26 01:24:36] ERROR : Ambulance delay detected
+[2026-04-26 01:27:00] INFO : System started
+[2026-04-26 01:27:00] INFO : Emergency request received
+[2026-04-26 01:27:00] WARN : High traffic in rescue route
+[2026-04-26 01:27:00] ERROR : Ambulance delay detected
+[2026-04-26 01:30:29] INFO : System started
+[2026-04-26 01:30:29] INFO : Emergency request received
+[2026-04-26 01:30:29] WARN : High traffic in rescue route
+[2026-04-26 01:30:29] ERROR : Ambulance delay detected

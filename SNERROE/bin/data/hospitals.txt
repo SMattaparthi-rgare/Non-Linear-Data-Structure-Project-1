@@ -1,0 +1,10 @@
+H001,Government General Hospital,Chennai,12,150,ICU_AVAILABLE
+H002,City Care Hospital,Hyderabad,8,90,ICU_LIMITED
+H003,LifeLine Medical Center,Bangalore,15,200,ICU_AVAILABLE
+H004,Green Cross Hospital,Vijayawada,6,70,ICU_FULL
+H005,Sunrise Hospital,Visakhapatnam,10,120,ICU_AVAILABLE
+H006,Metro Emergency Hospital,Chennai,20,300,ICU_AVAILABLE
+H007,Hope Care Hospital,Tirupati,5,60,ICU_LIMITED
+H008,Starlight Hospital,Hyderabad,9,110,ICU_FULL
+H009,Unity Health Center,Guntur,7,80,ICU_AVAILABLE
+H010,Prime Multi Speciality Hospital,Bangalore,18,250,ICU_AVAILABLE

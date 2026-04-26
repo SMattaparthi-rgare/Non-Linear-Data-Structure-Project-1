@@ -1,0 +1,13 @@
+C001,C002,Chennai,Chengalpattu,35,OPEN
+C002,C003,Chengalpattu,Villupuram,60,OPEN
+C003,C004,Villupuram,Trichy,120,CONGESTED
+C004,C005,Trichy,Madurai,135,OPEN
+C005,C006,Madurai,Tirunelveli,160,OPEN
+C001,C007,Chennai,Thiruvallur,45,CONGESTED
+C007,C008,Thiruvallur,Vellore,70,OPEN
+C008,C009,Vellore,Salem,110,OPEN
+C009,C010,Salem,Erode,95,OPEN
+C010,C005,Erode,Madurai,150,CONGESTED
+C002,C008,Chengalpattu,Vellore,140,OPEN
+C003,C009,Villupuram,Salem,130,CONGESTED
+C004,C010,Trichy,Erode,100,OPEN

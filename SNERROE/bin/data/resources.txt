@@ -1,0 +1,15 @@
+RS001,Ambulance,Chennai,5,AVAILABLE
+RS002,Ambulance,Hyderabad,3,AVAILABLE
+RS003,Ambulance,Bangalore,2,IN_MAINTENANCE
+RS004,MedicalKit,Chennai,50,AVAILABLE
+RS005,MedicalKit,Hyderabad,30,LOW_STOCK
+RS006,MedicalKit,Bangalore,40,AVAILABLE
+RS007,RescueTeam,Vijayawada,10,AVAILABLE
+RS008,RescueTeam,Visakhapatnam,8,DEPLOYED
+RS009,Helicopter,Chennai,1,AVAILABLE
+RS010,Helicopter,Bangalore,0,NOT_AVAILABLE
+RS011,WaterSupplyUnit,Guntur,20,AVAILABLE
+RS012,FoodPackets,Tirupati,500,AVAILABLE
+RS013,PortableICU,Hyderabad,5,LOW_STOCK
+RS014,EmergencyDoctorPool,Chennai,15,AVAILABLE
+RS015,FireEngine,Visakhapatnam,4,DEPLOYED

@@ -1,0 +1,13 @@
+=== SORTING BENCHMARK ===
+MergeSort Time: 6845100
+QuickSort Time: 1180700
+HeapSort Time: 1533300
+
+=== TREE BENCHMARK ===
+BST INSERT Time: 451545100
+AVL INSERT Time: 6142000
+
+=== GRAPH BENCHMARK ===
+Dijkstra Time: 4402600
+BellmanFor Time: 712200
+
